@@ -1,0 +1,7 @@
+{
+  "name": "llm-data-guard",
+  "version": "0.1.0",
+  "description": "Companion Skill for the llm-data-guard local LLM data-supervision gateway.",
+  "author": { "name": "bingqiangfan1-collab" },
+  "license": "Apache-2.0"
+}
