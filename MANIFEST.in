@@ -1,0 +1,6 @@
+include LICENSE README.md
+include .gitignore
+recursive-include skills *.md
+recursive-include .claude-plugin *.json
+recursive-include tests *.py
+recursive-include .github *.yml

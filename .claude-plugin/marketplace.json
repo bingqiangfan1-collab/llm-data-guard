@@ -1,0 +1,12 @@
+{
+  "name": "llm-data-guard",
+  "owner": { "name": "bingqiangfan1-collab" },
+  "metadata": { "description": "Companion Skill for the llm-data-guard local LLM data-supervision gateway." },
+  "plugins": [
+    {
+      "name": "llm-data-guard",
+      "source": "./",
+      "description": "Manage the local llm-data-guard supervision gateway: status, audit logs, redaction rules, notarization proofs, canaries, integrity checks."
+    }
+  ]
+}
